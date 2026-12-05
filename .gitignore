@@ -1,0 +1,47 @@
+# macOS / OS generated files
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+Desktop.ini
+
+# Editors & IDEs
+.vscode/
+.idea/
+*.code-workspace
+*~
+*.swp
+*.swo
+*.bak
+*.tmp
+*.orig
+
+# AI agent local state & internal instruction files (prevent accidental public leak)
+.gemini/
+.claude/
+.cursor/
+.codex/
+.agy/
+.antigravity/
+.aider*
+AGENTS.md
+CLAUDE.md
+GEMINI.md
+
+# Secrets & environment variables
+.env
+.env.*
+*.pem
+*.key
+
+# Drafts, scratch & caches
+draft*
+scratch/
+tmp/
+__pycache__/
+*.py[cod]
+.venv/
+node_modules/
